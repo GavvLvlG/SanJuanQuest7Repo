@@ -11,8 +11,8 @@ GameObject:
   - component: {fileID: 7827270987016823344}
   - component: {fileID: 7471784963648853026}
   - component: {fileID: 6068578074000199046}
-  - component: {fileID: 8164274490546296846}
   - component: {fileID: 7667160764475811726}
+  - component: {fileID: 8942041035820684399}
   m_Layer: 0
   m_Name: Bullet Nu
   m_TagString: Untagged
@@ -121,20 +121,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &8164274490546296846
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7493621191567801201}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6ba0c38512bd9a1498eab65c0258c980, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  lifetime: 3
-  speed: 15
 --- !u!70 &7667160764475811726
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -172,3 +158,17 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 7.28, y: 3.6}
   m_Direction: 0
+--- !u!114 &8942041035820684399
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7493621191567801201}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a0365e0f5dac44afb06ed18fdf780f2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Bullet2
+  lifetime: 3
+  speed: 15

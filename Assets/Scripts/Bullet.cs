@@ -4,8 +4,8 @@ public class Bullet : MonoBehaviour
 {
     public float lifetime = 3f;
     public float speed = 15.0f;
-    private Vector2 direction = Vector2.right;
-    private Vector2 velocity;
+    protected Vector2 direction = Vector2.right;
+    protected Vector2 velocity;
 
     private void Start()
     {
@@ -26,7 +26,7 @@ public class Bullet : MonoBehaviour
     {
         this.direction = direction;
     }
-    void OnTriggerEnter2D(Collider2D collision)
+    protected virtual void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.CompareTag("Enemy"))
         {

@@ -211,4 +211,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player3
   speed: 5
-  bulletPrefab: {fileID: 8164274490546296846, guid: 46ac0656a0b97d34bb0ea533ca07d7f6, type: 3}
+  bulletPrefab: {fileID: 8942041035820684399, guid: 46ac0656a0b97d34bb0ea533ca07d7f6, type: 3}
